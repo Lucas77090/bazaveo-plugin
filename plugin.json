@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bazaveo",
+  "displayName": "Bazaveo",
+  "version": "1.0.0",
+  "description": "Products that sell in France: search, gift ideas by age, compare two or three products, product pages and the current selection. No prices.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Give me a gift idea for an 8-year-old.",
+    "Find a portable speaker.",
+    "Show me the Bazaveo shelves."
+  ],
+  "author": {
+    "name": "Lumyo Studio",
+    "url": "https://bazaveo.com"
+  },
+  "homepage": "https://bazaveo.com/connecter-claude/",
+  "license": "Proprietary",
+  "keywords": [
+    "products",
+    "gifts",
+    "reviews",
+    "shopping"
+  ],
+  "repository": "https://github.com/lucas77090/bazaveo-plugin"
+}

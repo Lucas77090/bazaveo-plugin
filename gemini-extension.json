@@ -1,0 +1,10 @@
+{
+  "name": "bazaveo",
+  "version": "1.0.0",
+  "description": "Products that sell in France: search, gift ideas by age, compare two or three products, product pages and the current selection. No prices.",
+  "mcpServers": {
+    "bazaveo": {
+      "httpUrl": "https://bazaveo.com/mcp"
+    }
+  }
+}
