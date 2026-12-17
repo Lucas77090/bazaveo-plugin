@@ -3,7 +3,8 @@
 Products that sell in France: search, gift ideas by age, compare two or three products, product pages and the current selection. No prices.
 
 - Server: `https://bazaveo.com/mcp` (remote HTTPS, Streamable HTTP)
-- 6 read-only tools: `chercher_produits`, `proposer_cadeaux`, `comparer_produits`, `lire_fiche_produit`, `lister_selection`, `lister_rayons`.
+- 8 read-only tools: `chercher_produits`, `proposer_cadeaux`, `lister_ventes_en_france`, `comparer_produits` (verdict for a stated use), `verifier_avant_achat`, `lire_fiche_produit`, `lister_selection`, `lister_rayons`.
+- Every answer carries Bazaveo's own data: dated sales signal in France, buyer review summary, the flaw the photo does not show and its source.
 - No account and no key.
 - Documentation: https://bazaveo.com/connecter-claude/
 - Publisher: Lumyo Studio, https://bazaveo.com
@@ -13,3 +14,11 @@ Products that sell in France: search, gift ideas by age, compare two or three pr
 - Antigravity: `agy plugin install https://github.com/lucas77090/bazaveo-plugin`
 - Gemini CLI: `gemini extensions install https://github.com/lucas77090/bazaveo-plugin`
 - Any other MCP client: add the server URL above as a remote (Streamable HTTP) MCP server.
+
+## OpenAI (ChatGPT directory) package
+
+`openai/` holds the Agent Plugins package submitted in the OpenAI Platform dashboard: `plugin.json` (listing, 5 positive and 3 negative review cases, release notes), `mcp.json`, the onboarding skill and the icon. Build the ZIP from inside the folder so `plugin.json` sits at the ZIP root:
+
+    cd openai && zip -r ../bazaveo-openai-1.1.0.zip plugin.json mcp.json skills assets
+
+The demo video URL and reviewer details are entered in the dashboard, not in the package.
