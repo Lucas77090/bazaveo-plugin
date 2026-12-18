@@ -3,7 +3,14 @@
   "mcpServers": {
     "bazaveo": {
       "type": "streamable-http",
-      "url": "https://bazaveo.com/mcp"
+      "url": "https://bazaveo.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
     }
   }
 }
