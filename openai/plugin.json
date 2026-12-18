@@ -19,7 +19,7 @@
         "shortDescription": "What really sells in France",
         "longDescription": "Bazaveo is an independent selection of products that really sell in France, built from data a web search does not give together: for each product, a dated sales signal in France (bestseller rank, search interest), a summary of what buyers say, and the flaw the photo does not show, with its source (buyer reviews or a cited independent test).\n\nWith Bazaveo you can:\n- see what is selling right now in France, by aisle or audience, each product with its dated sales signal;\n- get gift ideas for a given age;\n- compare two or three products and, if you say what it is for (the beach, a plane, an 8-year-old), get a verdict for that use drawn only from the product sheets, with each product's assets and limits;\n- get a check-before-you-buy list for a product: what is sold separately, compatibility, the right version, age, battery, size, sturdiness, each point with its source;\n- read the full product sheet.\n\nIntended for shoppers in France and French-speaking countries looking for a gift or a reliable product. Limitations: Bazaveo shows no price and takes no order; it links to its own product sheets. The catalogue is curated (toys and games, tech, home, beauty) rather than exhaustive, and product sheets are written in French. No account is needed and no personal data is requested.",
         "developerName": "Lumyo Studio",
-        "category": "Shopping",
+        "category": "Other",
         "capabilities": [
           "What sells in France, with dated sales signals",
           "Buyer review summaries",
