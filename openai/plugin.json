@@ -92,7 +92,8 @@
           ]
         },
         "commerce": false,
-        "commerce_description": "Bazaveo sells nothing, shows no price and processes no payment. Its answers link only to its own product sheets on bazaveo.com."
+        "commerce_description": "Bazaveo sells nothing, shows no price and processes no payment. Its answers link only to its own product sheets on bazaveo.com.",
+        "demo_recording_url": "https://bazaveo.com/demo/bazaveo-chatgpt-demo.mp4"
       },
       "publication": {
         "countries": ["FR", "BE", "CH", "LU"],
